@@ -2,6 +2,7 @@
 name = "sapayoa"
 version = "0.1.0"
 edition = "2024"
+license = "MIT OR Apache-2.0"
 
 [dependencies]
 suppaftp = { version = "12", features = ["native-tls"] }

@@ -21,4 +21,6 @@ For a small example after the overview, follow [Mato's Zenodo toy-dataset walkth
 
 The [technical guide](TECHNICAL.md) covers MassIVE and Zenodo downloads, checksums, safe restarts, source limitations, and exact commands.
 
+Sapayoa is available under either the [MIT license](LICENSE-MIT) or the [Apache 2.0 license](LICENSE-APACHE).
+
 *Naming note: For new species names, we take inspiration from [colonizer](https://crates.io/crates/colonizer)'s `inspire` mode, which suggests names from the Catalogue of Life, rather than inventing each crate name ourselves.*
