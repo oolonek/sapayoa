@@ -2,7 +2,7 @@
 
 Sapayoa downloads public mass-spectrometry datasets from MassIVE and Zenodo using their DOI (a permanent dataset identifier). It keeps a record of the files it fetched so you can check them later. Downloading makes source files available; it does not identify chemicals in a sample.
 
-The flock turns mass-spectrometry samples and measurements into traceable evidence for possible chemical matches; it can also export a knowledge graph. Sapayoa supplies the source datasets. Start with the [flock overview](https://github.com/oolonek/flock-roadmap/blob/main/README.md) to see how the tools fit together.
+The flock turns mass-spectrometry samples and measurements into traceable evidence for possible chemical matches; it can also export a knowledge graph. Sapayoa supplies the source datasets. Start with the [flock overview](https://github.com/oolonek/isla-gabriola-flock/blob/main/README.md) to see how the tools fit together.
 
 The name refers to the sapayoa (*[Sapayoa aenigma](https://www.catalogueoflife.org/data/taxon/6XJVW)*; [Wikidata](https://www.wikidata.org/wiki/Q1090032)), a small bird native to Central and South America.
 
